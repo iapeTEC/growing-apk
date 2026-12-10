@@ -2,7 +2,7 @@
 
 **[Baixar o GROWin para Android](https://github.com/iapeTEC/growing-apk/releases/latest/download/GROWin.apk)**
 
-O aplicativo conecta seu telefone ao GROWin da escola. Use a mesma conta que você utiliza no [site da capelania](https://growing.iape.tech). É preciso ter Android 6.0 ou superior, um navegador compatível instalado e acesso à internet.
+O aplicativo conecta seu telefone ao GROWin da escola. Use a mesma conta que você utiliza no [site da capelania](https://growing.iape.tech). É preciso ter Android 6.0 ou superior, um navegador atualizado instalado e acesso à internet.
 
 ## Instalação
 
